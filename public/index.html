@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EvalTrace-MCP -- Deterministic Evaluation Validity &amp; Calibration Science</title>
+  <style>
+    :root { color-scheme: light; --ink: #122138; --muted: #4b5a70; --bg: #f6f8fb; --card: #ffffff; --line: #d7e0ec; --accent: #1d4ed8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 56px; }
+    .hero { background: var(--ink); color: #ffffff; border-radius: 10px; padding: 28px 30px; margin-bottom: 24px; }
+    .hero h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.01em; }
+    .hero p { margin: 0; color: #d6e2f5; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+    .kpi .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 700; }
+    .kpi .val { font-size: 16px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; margin-bottom: 18px; }
+    .card h2 { margin: 0 0 10px; font-size: 18px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn { display: inline-block; padding: 9px 14px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid var(--accent); color: var(--accent); background: #eff6ff; }
+    .btn.primary { background: var(--accent); color: #ffffff; }
+    code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; font-size: 13px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>EvalTrace-MCP: Deterministic Evaluation Validity &amp; Calibration Decomposition</h1>
+      <p>Open-source Python AST verification, exact Murphy (1973) Brier/ECE calibration decomposition, and paired perturbation generalization-gap measurement for technical AI safety evaluations.</p>
+      <div class="links">
+        <a class="btn primary" href="/EvalTrace_MCP_Iliad_Research_Proposal.pdf">Read 2-Page Research Proposal (PDF)</a>
+        <a class="btn primary" href="/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf">View Research CV (1-Page PDF)</a>
+        <a class="btn" href="/health">Health Endpoint</a>
+        <a class="btn" href="/.well-known/mcp/server-card.json">MCP Server Card</a>
+        <a class="btn" href="https://github.com/duongynhi000006-tech/evaltrace-mcp">MIT Source Repository</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="kpi"><div class="lbl">Python AST Invariants</div><div class="val">8 Rules (ET-AST-01..08)</div></div>
+      <div class="kpi"><div class="lbl">Exact Calibration Math</div><div class="val">Murphy Brier + ECE + Wilson</div></div>
+      <div class="kpi"><div class="lbl">Edge MCP Endpoint</div><div class="val">POST /mcp (4 Tools)</div></div>
+      <div class="kpi"><div class="lbl">Privacy &amp; Network</div><div class="val">Stateless, 0 Outbound Calls</div></div>
+    </section>
+
+    <section class="card">
+      <h2>Scientific Motivation</h2>
+      <p>Safety evaluation scores routinely conflate four distinct phenomena: genuine out-of-distribution capability, surface benchmark memorization, silent harness/prompt leakage, and poorly calibrated judge thresholds. EvalTrace-MCP combines deterministic Python <code>ast.NodeVisitor</code> harness verification with exact statistical calibration decomposition and paired semantic-perturbation testing so researchers can distinguish real alignment progress from evaluation artifacts.</p>
+    </section>
+
+    <section class="card">
+      <h2>Stateless MCP JSON-RPC 2.0 Tools (<code>POST /mcp</code>)</h2>
+      <ul>
+        <li><code>compute_calibration_decomposition</code> -- Exact Murphy (1973) Brier decomposition (<code>reliability - resolution + uncertainty</code>), binned Expected Calibration Error (ECE), and exact Wilson 95% binomial CI.</li>
+        <li><code>compute_perturbation_gap</code> -- Paired generalization gap (<code>Delta_pert = Acc_orig - Acc_pert</code>), discordant counts, continuity-corrected McNemar chi-square p-value, and Contamination-Sensitivity Index (CSI).</li>
+        <li><code>audit_eval_harness_source</code> -- Deterministic structural harness audit (<code>ET-01..ET-12</code>) with string-aware <code>//</code>, <code>/* */</code>, and Python <code>#</code> comment stripping plus OASIS SARIF 2.1.0 output.</li>
+        <li><code>list_evaltrace_methodology</code> -- Full methodology specification, mathematical definitions, and honest unit-fixture provenance disclosure.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Honest Pre-Grant Provenance</h2>
+      <p>This repository ships verified deterministic Python AST and statistical unit-test fixtures (<code>CAL-FIX-01..06</code>) proving mathematical formula exactness and harness-leakage detection parity. Large-scale empirical audits of 40 public evaluation harnesses and live multi-model perturbation rollouts are scheduled as Milestones 1-3 of the proposed 9-month research program.</p>
+    </section>
+
+    <footer>
+      Lead Researcher: Nguyen Quang Huy (Independent, Vietnam) | Contact: duongynhi000005@gmail.com | License: MIT
+    </footer>
+  </main>
+</body>
+</html>

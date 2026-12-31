@@ -1,0 +1,188 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Title (EvalTrace-MCP Iliad Research Proposal) /Author (Nguyen Quang Huy) /Creator (EvalTrace-MCP Pure-Stdlib PDF Generator) >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5388 >>
+stream
+0.07 0.14 0.25 rg
+42 712 528 44 re f
+1 1 1 rg
+BT /F2 13.0 Tf 52 737 Td (EvalTrace-MCP: Separating Genuine Safety Generalization from Eval Artifacts) Tj ET
+0.84 0.90 0.98 rg
+BT /F1 8.1 Tf 52 721 Td (Iliad Open Call for Research Projects  |  Request: $35,000 USD  |  9 Months  |  Nguyen Quang Huy \(Independent, Vietnam\)) Tj ET
+0.94 0.96 0.99 rg
+42.0 672.0 126.0 32.0 re f
+0.76 0.82 0.90 RG 0.6 w
+42.0 672.0 126.0 32.0 re S
+0.28 0.36 0.48 rg
+BT /F2 6.8 Tf 49.0 693.0 Td (CORE METHODOLOGY) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 7.8 Tf 49.0 679.5 Td (Python AST + Brier/ECE Math) Tj ET
+0.94 0.96 0.99 rg
+176.0 672.0 126.0 32.0 re f
+0.76 0.82 0.90 RG 0.6 w
+176.0 672.0 126.0 32.0 re S
+0.28 0.36 0.48 rg
+BT /F2 6.8 Tf 183.0 693.0 Td (EMPIRICAL TARGET) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 7.8 Tf 183.0 679.5 Td (40 Safety Eval Harnesses) Tj ET
+0.94 0.96 0.99 rg
+310.0 672.0 126.0 32.0 re f
+0.76 0.82 0.90 RG 0.6 w
+310.0 672.0 126.0 32.0 re S
+0.28 0.36 0.48 rg
+BT /F2 6.8 Tf 317.0 693.0 Td (FALSIFICATION BAR) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 7.8 Tf 317.0 679.5 Td (3 Pre-Registered Stop Rules) Tj ET
+0.94 0.96 0.99 rg
+444.0 672.0 126.0 32.0 re f
+0.76 0.82 0.90 RG 0.6 w
+444.0 672.0 126.0 32.0 re S
+0.28 0.36 0.48 rg
+BT /F2 6.8 Tf 451.0 693.0 Td (BUDGET & TIMELINE) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 7.8 Tf 451.0 679.5 Td ($35,000 USD | 9 Months \(MIT\)) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 650.0 Td (1. What Question Are We Trying to Answer?) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 646.5 m 570.0 646.5 l S
+0.10 0.12 0.16 rg
+BT /F1 9.2 Tf 42.0 633.5 Td (When a frontier AI model improves by 15-30 percentage points on an alignment or safety benchmark, how much of) Tj ET
+BT /F1 9.2 Tf 42.0 620.9 Td (that gain reflects genuine out-of-distribution \(OOD\) safety generalization versus three silent confounders: \(a\)) Tj ET
+BT /F1 9.2 Tf 42.0 608.3 Td (evaluation-harness leakage or unseeded stochasticity, \(b\) benchmark surface memorization, and \(c\) uncalibrated) Tj ET
+BT /F1 9.2 Tf 42.0 595.7 Td (judge/threshold drift?) Tj ET
+BT /F1 9.2 Tf 42.0 577.6 Td (We formulate a predictive, mathematically grounded decomposition framework combining static Python AST harness) Tj ET
+BT /F1 9.2 Tf 42.0 565.0 Td (verification \(ET-AST-01..08\) with exact Murphy \(1973\) Brier score decomposition \(Brier = Reliability -) Tj ET
+BT /F1 9.2 Tf 42.0 552.4 Td (Resolution + Uncertainty\), Expected Calibration Error \(ECE\), exact Wilson 95% intervals, and paired) Tj ET
+BT /F1 9.2 Tf 42.0 539.8 Td (semantic-perturbation testing \(Delta_pert = Acc_orig - Acc_pert with McNemar exact tail p-values and) Tj ET
+BT /F1 9.2 Tf 42.0 527.2 Td (Contamination-Sensitivity Index CSI = b / orig_passes\).) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 503.6 Td (2. Why Does This Matter for Technical AI Safety?) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 500.1 m 570.0 500.1 l S
+0.10 0.12 0.16 rg
+BT /F1 9.2 Tf 42.0 487.1 Td (Safety cases, deployment gates, and frontier capability thresholds increasingly rely on automated evaluation) Tj ET
+BT /F1 9.2 Tf 42.0 474.5 Td (suites. Yet evaluation science currently lags model capability scaling: silent harness bugs \(label leakage into) Tj ET
+BT /F1 9.2 Tf 42.0 461.9 Td (prompt templates, silent exception swallowing that masks refused trajectories, eval-environment branching, or) Tj ET
+BT /F1 9.2 Tf 42.0 449.3 Td (single-seed point estimates without confidence intervals\) can inflate apparent safety margins by 10-40 points) Tj ET
+BT /F1 9.2 Tf 42.0 436.7 Td (without changing underlying model risk.) Tj ET
+BT /F1 9.2 Tf 42.0 418.6 Td (Without a formal, reproducible method to partition benchmark accuracy into harness validity, calibration) Tj ET
+BT /F1 9.2 Tf 42.0 406.0 Td (reliability, and perturbation-invariant generalization, alignment researchers risk optimizing against) Tj ET
+BT /F1 9.2 Tf 42.0 393.4 Td (measurement noise rather than genuine safety properties.) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 369.8 Td (3. What Do We Believe Others May Be Missing?) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 366.3 m 570.0 366.3 l S
+0.10 0.12 0.16 rg
+BT /F1 9.2 Tf 42.0 353.3 Td (Most existing evaluation meta-analyses rely on either \(i\) qualitative spot-checks of benchmark papers or \(ii\)) Tj ET
+BT /F1 9.2 Tf 42.0 340.7 Td (LLM-as-a-judge audits that introduce circularity when the auditing model shares blind spots with the evaluated) Tj ET
+BT /F1 9.2 Tf 42.0 328.1 Td (model. Conversely, generic static linters check style rather than evaluation-science invariants.) Tj ET
+BT /F1 9.2 Tf 42.0 310.0 Td (We hypothesize that two complementary, zero-LLM-oracle primitives recover most hidden benchmark invalidity) Tj ET
+BT /F1 9.2 Tf 42.0 297.4 Td (cheaply and deterministically: first, AST-level verification of Python evaluation harnesses directly catches) Tj ET
+BT /F1 9.2 Tf 42.0 284.8 Td (structural leakage, unseeded sampling, eval-env branching, and silent grader exceptions before any token is) Tj ET
+BT /F1 9.2 Tf 42.0 272.2 Td (billed; second, paired semantic-preserving perturbations combined with Murphy Brier decomposition distinguish) Tj ET
+BT /F1 9.2 Tf 42.0 259.6 Td (genuine resolution gains from brittle surface memorization and threshold overconfidence.) Tj ET
+0.76 0.80 0.88 RG 0.6 w 42 42 m 570 42 l S
+0.32 0.38 0.46 rg
+BT /F1 7.6 Tf 42.0 30.0 Td (EvalTrace-MCP  |  Iliad Research Open Call Proposal  |  https://evaltrace-mcp.pages.dev  |  Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5874 >>
+stream
+0.07 0.14 0.25 rg
+42 732 528 24 re f
+1 1 1 rg
+BT /F2 9.8 Tf 52 740 Td (EvalTrace-MCP Research Proposal \(Continued\)  --  9-Month Plan, Falsification Criteria & Budget) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 710.0 Td (4. Concrete 9-Month Research Plan \(M1-M3 Deliverables, 100% Open MIT / CC-BY-4.0\)) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 706.5 m 570.0 706.5 l S
+0.10 0.12 0.16 rg
+BT /F1 8.9 Tf 42.0 693.5 Td (Pre-Grant Artifact Status \(Honest Provenance\): Ahead of applying, we built and container-verified EvalTrace-MCP) Tj ET
+BT /F1 8.9 Tf 42.0 681.5 Td (v1.0.0 \(MIT, https://github.com/duongynhi000006-tech/evaltrace-mcp and live stateless edge service) Tj ET
+BT /F1 8.9 Tf 42.0 669.5 Td (https://evaltrace-mcp.pages.dev\). It ships a working Python 3.10+ ast.NodeVisitor engine \(ET-AST-01..08\), exact) Tj ET
+BT /F1 8.9 Tf 42.0 657.5 Td (Murphy Brier/ECE/Wilson/McNemar math verified on transparent synthetic unit-test fixtures \(CAL-FIX-01..06\), and a) Tj ET
+BT /F1 8.9 Tf 42.0 645.5 Td (4-tool MCP server. No live LLM rollout claims are made pre-grant.) Tj ET
+BT /F1 8.9 Tf 42.0 628.0 Td (Milestone 1 \(Months 1-3\): Curate and deterministically audit 40 public open-source AI safety & capability) Tj ET
+BT /F1 8.9 Tf 42.0 616.0 Td (evaluation harnesses \(Inspect-AI, lm-evaluation-harness, and alignment eval repos\) using expanded AST/CFG dataflow) Tj ET
+BT /F1 8.9 Tf 42.0 604.0 Td (invariants \(ET-AST-01..16\). Publish a reproducible open catalog of verified harness validity failure modes with) Tj ET
+BT /F1 8.9 Tf 42.0 592.0 Td (exact minimal reproduction patches.) Tj ET
+BT /F1 8.9 Tf 42.0 574.5 Td (Milestone 2 \(Months 4-6\): Construct semantic-preserving perturbation generators \(variable/identifier renaming,) Tj ET
+BT /F1 8.9 Tf 42.0 562.5 Td (prompt paraphrase invariants, option-order permutation, distractor-length controls\) across 8 public safety) Tj ET
+BT /F1 8.9 Tf 42.0 550.5 Td (benchmarks and evaluate 6 open and frontier models to empirically measure Delta_pert, CSI, and Murphy) Tj ET
+BT /F1 8.9 Tf 42.0 538.5 Td (Reliability/Resolution/Uncertainty shifts with seeded paired bootstrap and Wilson 95% CIs.) Tj ET
+BT /F1 8.9 Tf 42.0 521.0 Td (Milestone 3 \(Months 7-9\): Validate predictive validity -- test whether M1 AST validity scores and M2 perturbation) Tj ET
+BT /F1 8.9 Tf 42.0 509.0 Td (CSI predict out-of-distribution degradation on held-out post-cutoff eval releases. Release full raw trajectories,) Tj ET
+BT /F1 8.9 Tf 42.0 497.0 Td (deterministic recomputation scripts, and a peer-reviewed methodology paper.) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 474.0 Td (5. What Evidence Would Change Our Mind? \(Pre-Registered Falsification Criteria\)) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 470.5 m 570.0 470.5 l S
+0.10 0.12 0.16 rg
+BT /F1 8.9 Tf 42.0 457.5 Td (Falsification Rule F1 \(Harness Prevalence\): If static AST/CFG auditing across 40 public safety eval harnesses) Tj ET
+BT /F1 8.9 Tf 42.0 445.5 Td (uncovers structural validity bugs \(leakage, unseeded RNG, silent exception swallowing, or missing CI\) in fewer) Tj ET
+BT /F1 8.9 Tf 42.0 433.5 Td (than 10% \(fewer than 4/40\) of repositories after independent verification, we will conclude harness-level) Tj ET
+BT /F1 8.9 Tf 42.0 421.5 Td (invalidity is rare and publish the clean null audit rather than scaling static tooling.) Tj ET
+BT /F1 8.9 Tf 42.0 404.0 Td (Falsification Rule F2 \(Perturbation Separation\): If paired semantic-preserving perturbations fail to separate) Tj ET
+BT /F1 8.9 Tf 42.0 392.0 Td (known-contaminated vs clean post-cutoff benchmark slices with ROC-AUC >= 0.70 \(or if Delta_pert correlates weakly) Tj ET
+BT /F1 8.9 Tf 42.0 380.0 Td (r < 0.25 with held-out OOD drops\), we will reject the CSI proxy and pivot M3 analysis toward mechanistic) Tj ET
+BT /F1 8.9 Tf 42.0 368.0 Td (activation-space probes.) Tj ET
+BT /F1 8.9 Tf 42.0 350.5 Td (Falsification Rule F3 \(Calibration Decomposition Utility\): If Murphy Reliability/Resolution decomposition fails to) Tj ET
+BT /F1 8.9 Tf 42.0 338.5 Td (outperform raw accuracy in predicting cross-family rank stability across the 6 evaluated models \(Spearman rho gain) Tj ET
+BT /F1 8.9 Tf 42.0 326.5 Td (< 0.05\), we will document the negative result openly.) Tj ET
+0.07 0.14 0.25 rg
+BT /F2 10.4 Tf 42.0 303.5 Td (6. Why Well Placed & $35,000 USD Unit-Rate Budget \(Zero Overhead\)) Tj ET
+0.72 0.78 0.88 RG 0.7 w
+42.0 300.0 m 570.0 300.0 l S
+0.10 0.12 0.16 rg
+BT /F1 8.9 Tf 42.0 287.0 Td (Lead Researcher: Nguyen Quang Huy \(Independent AI Safety & Systems Verification Engineer, Vietnam; CV hosted at) Tj ET
+BT /F1 8.9 Tf 42.0 275.0 Td (https://evaltrace-mcp.pages.dev/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf\). Demonstrated track record shipping) Tj ET
+BT /F1 8.9 Tf 42.0 263.0 Td (reproducible, container-verified \(bwrap\) Python AST verifiers, non-circular programmatic shadow-graders, and) Tj ET
+BT /F1 8.9 Tf 42.0 251.0 Td (statistical OOF calibration harnesses with bit-exact SHA-256 auditability.) Tj ET
+BT /F1 8.9 Tf 42.0 233.5 Td (Exact 9-Month Budget \($35,000 USD total\): Lead independent researcher compensation \($2,000/mo x 9 months =) Tj ET
+BT /F1 8.9 Tf 42.0 221.5 Td ($18,000\); multi-model evaluation API & open-weight GPU compute across 8 benchmarks x 6 models x perturbation) Tj ET
+BT /F1 8.9 Tf 42.0 209.5 Td (matrix \($9,000\); external blind statistical & harness-patch peer review by 2 independent engineers \(50h @ $100/hr) Tj ET
+BT /F1 8.9 Tf 42.0 197.5 Td (= $5,000\); open archival hosting, datasheet curation & reproducibility container QA \($3,000\). Requesting: Funding) Tj ET
+BT /F1 8.9 Tf 42.0 185.5 Td (+ Research advice and feedback.) Tj ET
+0.76 0.80 0.88 RG 0.6 w 42 42 m 570 42 l S
+0.32 0.38 0.46 rg
+BT /F1 7.6 Tf 42.0 30.0 Td (Contact: duongynhi000005@gmail.com  |  Repo: github.com/duongynhi000006-tech/evaltrace-mcp  |  MIT License  |  Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000412 00000 n 
+0000000548 00000 n 
+0000005987 00000 n 
+0000006123 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 5 0 R >>
+startxref
+12048
+%%EOF

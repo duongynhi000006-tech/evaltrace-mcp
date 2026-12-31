@@ -1,0 +1,132 @@
+{
+  "schema_version": "iliad_35k_evaltrace_google_form_manifest_v1",
+  "program": "Iliad Research: Open Call for Research Projects",
+  "project_name": "EvalTrace-MCP",
+  "requested_usd": 35000,
+  "duration_months": 9,
+  "google_form_id": "1FAIpQLScE27pgYJGLswjE4oruFH_fAxqWRCyuu7f-It4VF1WKpOVs7Q",
+  "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLScE27pgYJGLswjE4oruFH_fAxqWRCyuu7f-It4VF1WKpOVs7Q/viewform",
+  "requires_signin": false,
+  "target_github_repo": "https://github.com/duongynhi000006-tech/evaltrace-mcp",
+  "target_cf_pages_url": "https://evaltrace-mcp.pages.dev",
+  "proposal_pdf": {
+    "relpath": "public/EvalTrace_MCP_Iliad_Research_Proposal.pdf",
+    "url": "https://evaltrace-mcp.pages.dev/EvalTrace_MCP_Iliad_Research_Proposal.pdf",
+    "pages": 2,
+    "bytes": 12327,
+    "sha256": "4a9d4ff4e7ac6a2ddd98f317e934c243e5b3678897e869f498100ed39102e011"
+  },
+  "cv_pdf": {
+    "relpath": "public/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf",
+    "url": "https://evaltrace-mcp.pages.dev/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf",
+    "pages": 1,
+    "bytes": 6195,
+    "sha256": "bc41c2893dd61c62d57f1ed7fa2bcbda3f65945e9f2e14d8ade46dfe665b24ba"
+  },
+  "google_form_13_fields": [
+    {
+      "entry_id": "entry.370494448",
+      "label": "Name",
+      "required": true,
+      "type": "short_text",
+      "value": "Nguyen Quang Huy"
+    },
+    {
+      "entry_id": "entry.1888228514",
+      "label": "Location",
+      "required": true,
+      "type": "short_text",
+      "value": "Vietnam"
+    },
+    {
+      "entry_id": "entry.1307126532",
+      "label": "Personal website, research profile, or relevant links",
+      "required": false,
+      "type": "paragraph",
+      "value": "Email: duongynhi000005@gmail.com | Live Demo & Docs: https://evaltrace-mcp.pages.dev | GitHub MIT Repo: https://github.com/duongynhi000006-tech/evaltrace-mcp"
+    },
+    {
+      "entry_id": "entry.94907615",
+      "label": "CV or resume",
+      "required": true,
+      "type": "paragraph",
+      "value": "https://evaltrace-mcp.pages.dev/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf"
+    },
+    {
+      "entry_id": "entry.1506086946",
+      "label": "Project title",
+      "required": true,
+      "type": "short_text",
+      "value": "EvalTrace-MCP: Separating Genuine Safety Generalization from Evaluation Artifacts via Python AST Verification and Calibration Decomposition"
+    },
+    {
+      "entry_id": "entry.332447061",
+      "label": "Link to the proposal",
+      "required": true,
+      "type": "short_text",
+      "value": "https://evaltrace-mcp.pages.dev/EvalTrace_MCP_Iliad_Research_Proposal.pdf"
+    },
+    {
+      "entry_id": "entry.1111377408",
+      "label": "Research area",
+      "required": true,
+      "type": "short_text",
+      "value": "Technical AI Safety -- Evaluation Science, Calibration & Deterministic Harness Verification"
+    },
+    {
+      "entry_id": "entry.818236607",
+      "label": "Short project overview",
+      "required": true,
+      "type": "paragraph",
+      "max_words": 100,
+      "value": "We investigate how to formally partition frontier AI safety benchmark gains into genuine out-of-distribution generalization versus harness leakage, surface memorization, and calibration drift. Over 9 months, we will audit 40 public safety evaluation harnesses using deterministic Python AST/CFG invariants (ET-AST-01..16) and run paired semantic-preserving perturbation experiments across 8 benchmarks and 6 models, measuring Murphy (1973) Brier decomposition (Reliability, Resolution, Uncertainty), Expected Calibration Error, Wilson 95% intervals, and McNemar perturbation gaps under three pre-registered falsification rules. Pre-grant MIT prototype ships working Python AST and mathematical unit-test fixtures; all datasets and recomputation code release openly."
+    },
+    {
+      "entry_id": "entry.1390910595",
+      "label": "Why the project matters",
+      "required": true,
+      "type": "paragraph",
+      "max_words": 100,
+      "value": "Safety cases and frontier deployment thresholds increasingly depend on automated evaluation suites, yet silent harness bugs (prompt leakage, unseeded sampling, eval-environment branching, silent exception swallowing, and missing confidence intervals) can inflate apparent safety margins by 10 to 40 points without lowering real risk. Existing LLM-as-a-judge audits suffer from circular blind spots, while generic linters ignore evaluation-science validity. By combining non-circular Python AST verification with exact Murphy Brier decomposition and paired perturbation testing, this work gives alignment labs a cheap, deterministic filter to separate real safety progress from measurement artifacts and publish falsifiable null results when benchmarks fail."
+    },
+    {
+      "entry_id": "entry.965903105",
+      "label": "Type of support requested",
+      "required": true,
+      "type": "checkboxes",
+      "allowed_options": [
+        "Funding",
+        "Research advice and feedback",
+        "Connections to collaborators",
+        "Help developing a research plan",
+        "Operational or organizational support",
+        "Support building a longer-term research project or independent organization"
+      ],
+      "value": [
+        "Funding",
+        "Research advice and feedback"
+      ]
+    },
+    {
+      "entry_id": "entry.647640129",
+      "label": "Approximate funding needs, if applicable",
+      "required": false,
+      "type": "short_text",
+      "value": "$35,000 USD over 9 months ($18k lead researcher, $9k multi-model eval compute/API, $5k external blind statistical review, $3k open reproducibility archive)"
+    },
+    {
+      "entry_id": "entry.787007151",
+      "label": "Any timing, visa, employment, or relocation considerations",
+      "required": false,
+      "type": "paragraph",
+      "value": "Full-time independent researcher based in Vietnam; no visa or relocation needed. Ready to start Milestone 1 immediately upon approval."
+    },
+    {
+      "entry_id": "entry.360757172",
+      "label": "How did you hear about this call?",
+      "required": false,
+      "type": "short_text",
+      "value": "AISafety.com Funding Directory"
+    }
+  ]
+}

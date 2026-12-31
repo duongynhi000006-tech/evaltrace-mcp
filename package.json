@@ -1,0 +1,24 @@
+{
+  "name": "evaltrace-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic Python AST evaluation-validity auditor, Murphy Brier/ECE calibration decomposition engine, and stateless MCP server for AI safety evaluation science.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/test_evaltrace_clean_public.mjs",
+    "verify": "node scripts/evaltrace_cli.mjs --verify-stage",
+    "self-test": "node scripts/evaltrace_cli.mjs --self-test"
+  },
+  "keywords": [
+    "ai-safety",
+    "alignment-evaluations",
+    "calibration",
+    "brier-decomposition",
+    "python-ast",
+    "mcp"
+  ]
+}

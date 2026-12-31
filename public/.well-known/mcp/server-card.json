@@ -1,0 +1,39 @@
+{
+  "name": "EvalTrace-MCP",
+  "version": "1.0.0",
+  "protocolVersion": "2024-11-05",
+  "description": "Stateless AI safety evaluation-validity MCP server implementing exact Murphy (1973) Brier calibration decomposition, Wilson 95% confidence intervals, paired perturbation generalization-gap testing, and deterministic evaluation-harness auditing with zero outbound network calls.",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy",
+  "homepage": "https://evaltrace-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/evaltrace-mcp",
+  "endpoints": {
+    "mcp": "/mcp",
+    "health": "/health",
+    "proposalPdf": "/EvalTrace_MCP_Iliad_Research_Proposal.pdf",
+    "cvPdf": "/Nguyen_Quang_Huy_AI_Safety_Research_CV.pdf"
+  },
+  "privacy": {
+    "stateless": true,
+    "outboundNetworkCalls": 0,
+    "storesUserInput": false
+  },
+  "tools": [
+    {
+      "name": "compute_calibration_decomposition",
+      "description": "Compute exact Murphy (1973) Brier decomposition (reliability, resolution, uncertainty), Expected Calibration Error (ECE), and exact Wilson 95% binomial CI."
+    },
+    {
+      "name": "compute_perturbation_gap",
+      "description": "Compute paired generalization gap (Delta_pert), discordant pairs, McNemar continuity-corrected chi-square statistic, and Wilson 95% CIs comparing original vs semantically perturbed eval runs."
+    },
+    {
+      "name": "audit_eval_harness_source",
+      "description": "Audit Python or JavaScript AI evaluation harness code across 12 deterministic evaluation-validity rules (ET-01..ET-12) with string-aware //, /* */, and # comment stripping and OASIS SARIF 2.1.0 export."
+    },
+    {
+      "name": "list_evaltrace_methodology",
+      "description": "List the 8 Python AST invariants (ET-AST-01..08), 12 edge structural rules (ET-01..12), mathematical calibration equations, and honest unit-fixture provenance."
+    }
+  ]
+}
